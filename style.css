@@ -1,0 +1,9 @@
+:root{--b:#2e6fb7;--bl:#eaf2fb;--t:#1f2d3a;--s:#5b6672}
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:var(--t);line-height:1.85;background:#fff}
+header{background:var(--bl);border-bottom:1px solid #d6e3f1}header .in{max-width:860px;margin:auto;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header a.logo{font-weight:bold;font-size:18px;color:var(--t);text-decoration:none}nav a{margin-left:16px;color:var(--b);text-decoration:none;font-size:14px}
+main{max-width:860px;margin:auto;padding:28px 20px 60px}h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px;padding-left:10px;border-left:5px solid var(--b)}
+.lead{color:var(--s)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:18px 0}.card{background:var(--bl);border-radius:12px;padding:16px}
+.card b{display:block;margin-bottom:4px}table{border-collapse:collapse;width:100%;margin:8px 0}td,th{border:1px solid #d6e3f1;padding:8px 10px;text-align:left;vertical-align:top;font-size:14px}th{background:var(--bl);width:34%}
+footer{border-top:1px solid #e3e9f0;color:var(--s);font-size:13px}footer .in{max-width:860px;margin:auto;padding:18px 20px}footer a{color:var(--s)}
+.date{color:var(--s);font-size:13px}
